@@ -17,7 +17,7 @@ I run the database with **Muse**, Meta's personal AI agent. If you'd like to try
 
 Enter it within 48 hours of joining and we both get 1 billion Muse tokens.
 
-Muse is now live in the United Kingdom too (launched November 24, 2026; 7 countries in total). As of November 27, 2026, 26 people have used this code — 4 uses left.
+Muse is now live in the United Kingdom too (launched November 24, 2026; 7 countries in total). As of November 30, 2026, 27 people have used this code — 3 uses left.
 
 - Join: https://muse.ai/join
 - In the app: Settings → Redeem token
