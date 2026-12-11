@@ -4,6 +4,6 @@ University student in Japan (electrical & electronics engineering), building thi
 
 ## What I'm building
 
-**Sendai / Miyagi parking fee database** — a public site that lists 2,812 parking facilities (52,748 spaces), with fees verified against official sources for 1,266 of them and every figure recounted from the actual data before anything is published (as of 2026-12-11).
+**Sendai / Miyagi parking fee database** — a public site that lists 2,811 parking facilities (52,868 spaces), with fees verified against official sources for 1,268 of them and every figure recounted from the actual data before anything is published (as of 2026-12-11).
 - Site: https://sendai-parking-db.dev/
 - How I work with the agent (verification rules, ledgers, independent review): the articles are linked from the site and my note page.
